@@ -14,3 +14,8 @@
 #flashNumber.practice-number.number-appearing{animation:numberArrival var(--appearance-duration,180ms) ease-out both;}
 @keyframes numberArrival{0%{transform:scale(.92);background:#d8eeec;box-shadow:0 0 0 5px #4dc9c133;}100%{transform:scale(1);background:#f2f3f5;box-shadow:0 3px 14px #23333c0a;}}
 @media(prefers-reduced-motion:reduce){#flashNumber.practice-number.number-appearing{animation:none;border:3px solid #4dc9c1;}}
+/* Fix iPhone Safari input auto zoom */
+#intervalInput {
+    font-size: 16px;
+    line-height: 1.5;
+}
